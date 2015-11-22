@@ -1,0 +1,1 @@
+Regex Search/History Search/Character Search
